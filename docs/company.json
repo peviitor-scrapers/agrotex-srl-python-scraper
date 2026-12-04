@@ -1,0 +1,13 @@
+{
+  "id": "2830353",
+  "company": "AGROTEX SRL",
+  "brand": null,
+  "status": "activ",
+  "location": [
+    "Carei"
+  ],
+  "website": [],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/agrotex-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-04T08:50:41Z"
+}

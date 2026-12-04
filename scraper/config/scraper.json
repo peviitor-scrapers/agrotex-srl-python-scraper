@@ -1,0 +1,12 @@
+{
+  "source": "eJobs",
+  "apiBase": "https://api.peviitor.ro/v1",
+  "sourceApi": "https://www.ejobs.ro/locuri-de-munca",
+  "sourceUrl": "https://www.ejobs.ro/company/societatea-comerciala-agrotex-s-r-l/239349",
+  "companyId": "239349",
+  "companyName": "AGROTEX SRL",
+  "jobDetailsPrefix": "https://www.ejobs.ro/user/locuri-de-munca/",
+  "maxAgeDays": 180,
+  "scraperFile": "https://github.com/peviitor-scrapers/agrotex-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+}
